@@ -22,7 +22,7 @@ Analytics dashboard and dataset tracking **employee utilization, billable hours,
 ```text
 ├── Employee_data.csv       # Raw employee activity dataset (7,999 rows × 8 columns)
 ├── Final_Dashboard.pdf     # Exported visual dashboard report (1 page)
-├── PROJECT_REPORT.md       # Detailed analytical project report
+├── PROJECT_REPORT.pdf      # Detailed analytical project report
 └── README.md               # Project overview and usage guide
 ```
 
